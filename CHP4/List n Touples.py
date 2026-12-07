@@ -1,4 +1,4 @@
-# friends = ["aryan", "roshan", "rohan", 1234]
+friends = ["aryan", "roshan", "rohan", 1234]
 
 
 # print(friends)
@@ -8,7 +8,7 @@
 
 # friends[3] = "kaddu"
 # print(friends)
-# print(friends[1:3])
+print(friends[1:3])
 
 # friends.append("harry")
 # friends.insert( 3, "mochi")

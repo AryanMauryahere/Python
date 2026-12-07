@@ -4,8 +4,8 @@
 
 for i in range(1, 11):
     a = i*5
-    # print(f"5 X {i} = {a} ")
-    print(i*5)
+    print(f"5 X {i} = {a} ")
+    # print(i*5)
 
 
 
