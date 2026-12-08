@@ -1,4 +1,4 @@
-friends = ["aryan", "roshan", "rohan", 1234]
+# friends = ["aryan", "roshan", "rohan", 1234]
 
 
 # print(friends)
@@ -8,11 +8,12 @@ friends = ["aryan", "roshan", "rohan", 1234]
 
 # friends[3] = "kaddu"
 # print(friends)
-print(friends[1:3])
+# print(friends[1:3])
 
 # friends.append("harry")
 # friends.insert( 3, "mochi")
 # friends.pop(0)
+# print(friends)
 # friends.remove("roshan")
 
 # print(friends)
@@ -26,7 +27,7 @@ print(friends[1:3])
 # b = (1)
 # print(type(b))
 
-# # a[0] = 12 it doesnt work cuz it is immutable
+# a[0] = 12 # it doesnt work cuz it is immutable
 
 
 
