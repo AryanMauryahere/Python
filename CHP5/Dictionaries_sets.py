@@ -1,20 +1,21 @@
-# a = {
+a = {
 
-#   "key" : "value" ,
-#   "aryan" : "good",
-#   "didi" : "bad",
-#  }
+  "key" : "value" ,
+  "aryan" : "good",
+  "didi" : "bad",
+ }
 
-# # print(a.values())
-# # print(a["aryan"])
-# # print(a.keys())
-# # print(a.items())
+print(a.values())
+print(a["aryan"])
+print(a.keys())
+print(a.items())
+print(a)
 
-# a.update({"c" : 3})
-# print(a)
+a.update({"c" : 3})
+print(a)
 
-# print(a.pop("c"))
-# print(a)
+print(a.pop("c"))
+print(a)
 
 # print(a.popitem()) # removes the last item in the dictionary
 # print(a)
@@ -30,18 +31,18 @@
 
 # ### sets
 
-s = set() #an empty set
+# s = set() #an empty set
 
-z = {} #an empty dictionary
+# z = {} #an empty dictionary
 
-set = { 1, 2, 3, 2, 2, 2, 3}
-print(set) 
-set.remove(3)
-print(set) 
-set.clear()
-print(set) 
+# set = { 1, 2, 3, 2, 2, 2, 3}
+# print(set) 
+# set.remove(3)
+# print(set) 
+# set.clear()
+# print(set) 
 
-set2 = {1, 5, 6, 89}
+# set2 = {1, 5, 6, 89}
 
-print(set.union(set2))
-print(set.intersection(set2))
+# print(set.union(set2))
+# print(set.intersection(set2))
