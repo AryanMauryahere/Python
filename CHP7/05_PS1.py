@@ -17,3 +17,8 @@ for i in range(1, 11):
 #     print(f"5 X {i} = {a} ")
 # #     print(i*5)
 #     i +=1
+
+
+a = 5
+for i in range (1, 11):
+    print(f"{a} X {i} = {a*i}")

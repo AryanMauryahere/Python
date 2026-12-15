@@ -1,11 +1,19 @@
 
 
-# # for i in range(1,4):
-# #     i = "*"
-# #     print(i)
+# for i in range(1,4):
+    # i = "*"
+    # print(i)
 
 
-# #     # print("*")
+    # print("*")
+
+n = int(input("Enter a numbar: "))
+i = 1
+for i in range(1, n + 1):
+  print((n - i)* " " + "*" * (2*i - 1) + (n - i)* " ")
+
+
+
 
 
 
@@ -29,12 +37,12 @@
 
 # # pattern 2
 
-# # n = int(input("Enter a number: "))
-# # i = 1
-# # for i in range(1, n+1):
-# #     print(" "*n, end="")
-# #     print("*"*n, end="") 
-# #     print(" ")
+# n = int(input("Enter a number: "))
+# i = 1
+# for i in range(1, n+1):
+#     print(" "*n, end="")
+#     print("*"*n, end="") 
+#     print(" ")
 
 # #Reverse order multiplicar=tion table
 
@@ -54,6 +62,16 @@
 
 
 # """
+
+# n = int(input("Enter a number: "))
+# i = 1
+# for i in range(1, n+1):
+#   print("*"*i)
+#   print(("*") + " "*(n-2) + ("*"))
+#   print("*"*n)
+
+
+
 
 # n = int(input("Enter a number: "))
 # i = 1

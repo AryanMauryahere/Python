@@ -1,6 +1,6 @@
 for i in range(100):  
-    if(i == 55): # exits the loop  
-        break
+    if(i == 55):   
+        break # exits the loop
     print(i)
 
 for i in range(100):  

@@ -59,8 +59,10 @@ a = input("Enter your fav language: ")
 
 b1 = input("Enter your name: ")
 b = input("Enter your fav language: ")
+
 c1 = input("Enter your name: ")
 c = input("Enter your fav language: ")
+
 d1 = input("Enter your name: ")
 d = input("Enter your fav language: ")
 
