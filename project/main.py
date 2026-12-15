@@ -15,8 +15,6 @@ usernum = userdict.get(user)
 
 print(f"The computer chose : {computerstr}\nYou chose : {computerdict.get(usernum)}")
 
-
-
 if(computer == usernum):
     print("It's a draw!")
 
@@ -41,6 +39,3 @@ else:
 
     else:
         print("Something went wrong!")
-
-
-
