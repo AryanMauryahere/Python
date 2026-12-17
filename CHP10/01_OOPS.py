@@ -10,10 +10,10 @@ a1 = Employee()
 print(a1.name , a1.Language , a1.salary)
 
 class Student:
-  college_name = "ABCD college"
+  college_name = "ABCD college" #class attribute, it is same for all the objects of the class
   def __init__(self, name, age): #constructor with arguments, self is a fix argument and the rest arguments are used to add a unique persom object
     # print("Adding new students...")
-    self.name = name
+    self.name = name #instance attribute
     self.age = age
 
   def welcome(self):
