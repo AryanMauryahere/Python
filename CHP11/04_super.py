@@ -5,11 +5,11 @@ class employee:
 
 class programmer(employee):
   def __init__(self):
-    print("This is programmer class")
     super().__init__() #this will call the constructor of employee class
+    print("This is programmer class")
   b = 2
 
-class coder(programmer):
+class coder(employee):
   def __init__(self):
     super().__init__()
     print("This is coder class") #only the coder class constructor will be called because it is the last class in the inheritance chain
@@ -22,4 +22,4 @@ p = programmer()
 print(p.a , p.b )
 
 c = coder()
-print(c.a , c.b , c.c) 
+print(c.a , c.c) 
