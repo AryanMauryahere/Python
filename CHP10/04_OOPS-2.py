@@ -46,6 +46,7 @@ class fortuner(toyota):
   def __init():
     print("This is a Fortuner")
 
+
 c = car()
 c2 = toyota()
 c3 = fortuner()
