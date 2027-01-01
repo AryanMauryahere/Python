@@ -47,8 +47,6 @@ class fortuner(toyota):
     print("This is a Fortuner")
 
 
-
-
 c = car()
 c2 = toyota()
 c3 = fortuner()
